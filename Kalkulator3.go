@@ -10,6 +10,9 @@ func main() {
 
 	jawab = "y"
 	for jawab == "y" {
+		fmt.Println("=========================================")
+		fmt.Println("Program Kalkulator Nilai Mata Kuliah")
+		fmt.Println("=========================================")
 		fmt.Print("Jumlah mata kuliah: ")
 		fmt.Scan(&jumlahMK)
 		for jumlahMK < 1 {
@@ -82,7 +85,8 @@ func main() {
 		}
 
 		ip = totalBobot / float64(jumlahMK)
-		fmt.Printf("IP sederhana: %.2f\n", ip)
+		fmt.Printf("IP semester: %.2f\n", ip)
+		fmt.Println("=========================================")
 
 		fmt.Print("Hitung lagi? (y/n): ")
 		fmt.Scan(&jawab)
